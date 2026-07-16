@@ -1,0 +1,14 @@
+{
+  "name": "rideapp-photobooth",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Photobooth IA RideApp pour événements",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

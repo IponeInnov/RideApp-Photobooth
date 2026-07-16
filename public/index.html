@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#08090d">
+    <title>RideApp — Pitlane Studio</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="logo" href="#" aria-label="RideApp Pitlane Studio">
+        <span class="logo-mark">R</span>
+        <span>RIDEAPP</span>
+      </a>
+      <div class="event"><i></i> MODE ÉVÉNEMENT</div>
+      <button class="sound" type="button" aria-label="Activer le son">⌁</button>
+    </header>
+
+    <main>
+      <section class="intro">
+        <p class="eyebrow">PITLANE STUDIO <span>•</span> LE CASTELLET</p>
+        <h1>Entrez dans la peau<br>d’un <em>pilote.</em></h1>
+        <p class="lede">Une photo. Quelques secondes. Votre portrait RideApp sur la ligne droite du Paul Ricard.</p>
+      </section>
+
+      <section class="studio">
+        <div class="steps" aria-label="Étapes">
+          <div class="step active"><span>01</span><strong>Votre photo</strong></div>
+          <div class="step"><span>02</span><strong>Création</strong></div>
+          <div class="step"><span>03</span><strong>Votre portrait</strong></div>
+        </div>
+
+        <div class="workspace single">
+          <div class="capture-panel">
+            <div class="panel-copy">
+              <span class="micro">ÉTAPE 01 / 03</span>
+              <h2>À vous de jouer.</h2>
+              <p>Pour simuler la future caméra, importez une photo smartphone nette, personne entière et centrée, visage face à l’objectif.</p>
+            </div>
+
+            <label class="dropzone" id="dropzone" for="photo">
+              <input id="photo" type="file" accept="image/*" capture="user">
+              <span class="camera-icon">◎</span>
+              <strong>Prendre une photo</strong>
+              <small>simulation de la prise de vue événement</small>
+              <span class="formats">JPG · PNG · WEBP</span>
+            </label>
+
+            <p class="error-message" id="error-message" role="alert" hidden></p>
+
+            <div class="privacy">
+              <span>♢</span>
+              <p><strong>Votre photo reste privée.</strong><br>Elle est traitée localement et effacée à la fin de cette session.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="controls" id="controls" hidden>
+          <button class="secondary" id="reset" type="button">Recommencer</button>
+          <button class="primary" id="generate" type="button">Générer mon portrait <span>→</span></button>
+        </div>
+      </section>
+    </main>
+
+    <div class="result-modal" id="result-modal" hidden>
+      <div class="result-card">
+        <button class="close" id="close" type="button" aria-label="Fermer">×</button>
+        <span class="micro">PORTRAIT TERMINÉ</span>
+        <h2>Vous êtes sur la grille.</h2>
+        <div class="generating" id="generating">
+          <span></span>
+          <strong>Création de votre portrait…</strong>
+          <small>Préparation de la combinaison et de la scène</small>
+        </div>
+        <img id="result-image" alt="Portrait RideApp généré par intelligence artificielle" hidden>
+        <div class="result-actions">
+          <button class="secondary" id="again" type="button">Nouvelle photo</button>
+          <a class="primary download" id="download" download="rideapp-pitlane.png">Télécharger le portrait ↓</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
